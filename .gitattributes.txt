@@ -1,6 +1,0 @@
-* -text
-*.manifest -text
-*.application -text
-*.deploy -text
-*.exe -text
-*.dll -text
